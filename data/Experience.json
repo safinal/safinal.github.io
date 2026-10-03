@@ -27,7 +27,7 @@
             "url": "",
             "position": "AI Engineer",
             "laboratory": "Matina",
-            "type": "Part-time",
+            "type": "",
             "date": "Apr 2024 - Jan 2025",
             "information": [
                 "Investigated and implemented culturally-aligned LLM post-training approaches by creating specialized datasets and leveraging Multiple LoRA Experts, resulting in the model Matina and a published paper at ACL 2025."
