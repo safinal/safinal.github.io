@@ -32,6 +32,17 @@
             "information": [
                 "Investigated and implemented culturally-aligned LLM post-training approaches by creating specialized datasets and leveraging Multiple LoRA Experts, resulting in the model Matina and a published paper at ACL 2025."
             ]
+        },
+        {
+            "logo": "/images/quera.svg",
+            "url": "",
+            "position": "Course Instructor",
+            "laboratory": "Quera",
+            "type": "",
+            "date": "Mar 2021 - Feb 2022",
+            "information": [
+                "Developed and instructed programming courses, including creating tutorials, designing unit-tested problems, and providing debugging support to students."
+            ]
         }
     ]
 }
